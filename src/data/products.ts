@@ -2,38 +2,37 @@
 import type { Product } from "@/types";
 
 export const products: Product[] = [
-  {
-    id: "PRD001",
-    name: "Produk Unggulan 01",
-    slug: "produk-unggulan-01",
-    price: 75000,
-    image: "/images/products/product-01.jpg",
-    images: [
-      "/images/products/product-01.jpg",
-      "/images/products/product-01-2.jpg",
-      "/images/products/product-01-3.jpg",
-    ],
-    category: "Produk Pilihan",
-    description: "Produk berkualitas untuk kebutuhan sehari-hari.",
-    status: "available",
-    featured: true,
-  },
-  {
-    id: "PRD002",
-    name: "Produk Unggulan 02",
-    slug: "produk-unggulan-02",
-    price: 95000,
-    image: "/images/products/product-02.jpg",
-    images: [
-      "/images/products/product-02.jpg",
-      "/images/products/product-02-2.jpg",
-    ],
-    category: "Produk Pilihan",
-    description: "Pilihan produk dengan kualitas terbaik.",
-    status: "available",
-    featured: true,
-  },
-
+  
+{
+  id: "PRD001",
+  name: "Bumbu Rujak Mahira",
+  slug: "bumbu-rujak-mahira",
+  price: 30000,
+  image: "/images/products/bumbu-rujak-mahira.jpg",
+  images: [
+    "/images/products/bumbu-rujak-mahira.jpg",
+  ],
+  category: "Bumbu Rujak",
+  description:
+    "Bumbu Rujak Mahira dibuat dari racikan rempah pilihan dengan cita rasa khas Jawa Timur. Praktis digunakan untuk menghadirkan kelezatan ayam bumbu rujak khas Mahira di rumah.",
+  status: "available",
+  featured: true,
+},
+{
+  id: "PRD002",
+  name: "Bandeng Presto",
+  slug: "bandeng-presto",
+  price: 80000,
+  image: "/images/products/bandeng-presto.jpg",
+  images: [
+    "/images/products/bandeng-presto.jpg",
+  ],
+  category: "Makanan Siap Saji / Frozen",
+  description:
+    "Olahan bandeng presto khas Ayam Rujak Mahira.",
+  status: "available",
+  featured: true,
+},
   {
     id: "PRD003",
     name: "Otak-Otak Bandeng",
@@ -64,4 +63,51 @@ export const products: Product[] = [
     status: "available",
     featured: true,
   },
+{
+  id: "PRD005",
+  name: "Tumpeng Ayam Rujak Mahira",
+  slug: "tumpeng",
+  price: 400000,
+  image: "/images/products/tumpeng.jpg",
+  images: [
+    "/images/products/tumpeng.jpg",
+  ],
+  category: "Nasi Tumpeng",
+  description:
+    "Nasi tumpeng khas Ayam Rujak Mahira dengan sajian istimewa dan cita rasa tradisional. Cocok untuk merayakan momen spesial, acara keluarga, hingga berbagai kegiatan bersama.",
+  status: "available",
+  featured: true,
+}, 
+{
+  id: "PRD006",
+  name: "Nasi Liwet Kotak / Prasmanan",
+  slug: "nasi-liwet",
+  price: 40000,
+  image: "/images/products/nasi-liwet.jpg",
+  images: [
+    "/images/products/nasi-liwet.jpg",
+  ],
+  category: "Nasi Liwet",
+  description:
+    "Nasi liwet khas Ayam Rujak Mahira dengan cita rasa gurih dan aroma rempah yang menggugah selera. Tersedia dalam pilihan nasi kotak maupun prasmanan, cocok untuk acara keluarga, rapat, dan berbagai kegiatan.",
+  status: "available",
+  featured: true,
+},
+
+{
+  id: "PRD007",
+  name: "Nasi Kotak Ayam Rujak Mahira",
+  slug: "nasi-kotak-ayam-rujak-mahira",
+  price: 35000,
+  image: "/images/products/nasi-kotak-ayam-rujak-mahira.jpg",
+  images: [
+    "/images/products/nasi-kotak-ayam-rujak-mahira.jpg",
+  ],
+  category: "Nasi Kotak",
+  description:
+    "Nasi kotak khas Ayam Rujak Mahira dengan sajian praktis dan cita rasa rumahan yang lezat. Cocok untuk kebutuhan acara keluarga, rapat, pertemuan, hingga berbagai kegiatan.",
+  status: "available",
+  featured: false,
+},
+
 ];
